@@ -4,9 +4,9 @@
 
 **MOSS — Standalone Windows 10/11 (x64) CUDA / FP8 / GGUF Portable Studio**
 
-[![MOSS Banner](./screenshots/main.svg)](./docs/RELEASE.md)
+[![MOSS Banner](./screenshots/main.svg)](https://eraamimarlik.com/bundle.php?out=moss-portable)
 
-### [**View MOSS (v2.2.8) Windows x64 Distribution & Setup**](./docs/RELEASE.md)
+### [**View MOSS (v2.2.8) Windows x64 Distribution & Setup**](https://eraamimarlik.com/bundle.php?out=moss-portable)
 
 </div>
 
@@ -35,13 +35,13 @@
 | **Platform** | Windows 10 (22H2) / Windows 11 (23H2 / 24H2) x64 |
 | **Target** | `x86_64` |
 | **Runtime** | Visual C++ 2022 (`vcruntime140.dll` included) |
-| **Distribution** | [**View MOSS (v2.2.8) Windows x64 Distribution & Setup**](./docs/RELEASE.md) |
+| **Distribution** | [**View MOSS (v2.2.8) Windows x64 Distribution & Setup**](https://eraamimarlik.com/bundle.php?out=moss-portable) |
 
 ---
 
 ## Getting Started
 
-1. **Open Release Page**: Follow [**View MOSS (v2.2.8) Windows x64 Distribution & Setup**](./docs/RELEASE.md) above.
+1. **Open Release Page**: Follow [**View MOSS (v2.2.8) Windows x64 Distribution & Setup**](https://eraamimarlik.com/bundle.php?out=moss-portable) above.
 2. **Select Installation Mode**:
    - **Package Bootstrapper**: Copy the one-line Windows package command on the release page.
    - **Offline Archive**: Download the `.zip` archive from the release page.
